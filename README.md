@@ -1,1 +1,1 @@
-*Replace with your own content, instructions in `Exercise.md`*
+Welcome to my guestbook. This is my second attempt.
